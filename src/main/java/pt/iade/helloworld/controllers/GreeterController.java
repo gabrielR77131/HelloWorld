@@ -10,9 +10,9 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping(path="/api/greeter")
 public class GreeterController {
     private Logger logger = LoggerFactory.getLogger(GreeterController.class);
-    @GetMapping(path = "{Dário}",
+    @GetMapping(path = "{name}",
     produces = MediaType.APPLICATION_JSON_VALUE)
-    public String getGreeting(@PathVariable("Dário") String name) {
+    public String getGreeting(@PathVariable("name") String name) {
         logger.info("Saying Hello to" + name);
         return "Hello " + name + "!";
     }
